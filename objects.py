@@ -41,10 +41,8 @@ try:
     result = car_dict["origin"]
     print("result:", result)
 
-except KeyError as err:
-    print("No origin state property found:", err)
-except AttributeError as err:
-    print("No speed property found:", err)
+except (KeyError, AttributeError) as err:
+    print("General error:", err)
 else:
     print("Execuetd successfully without errors")
 finally:
