@@ -14,4 +14,4 @@ print("result:", result)
  '''
 
 
-print((__builtins__))
+print(dir(__builtins__))
